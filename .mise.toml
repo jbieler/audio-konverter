@@ -1,0 +1,6 @@
+[tools]
+ffmpeg = "latest"
+
+[tasks.convert]
+description = "Konvertiert Audio-Dateien nach AAC"
+run = "./convert_to_aac.sh"
